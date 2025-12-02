@@ -1,5 +1,7 @@
 .App {
+  justify-content: center;
   text-align: center;
+  height: 500px;
 }
 
 .App-logo {
@@ -26,6 +28,11 @@
 
 .App-link {
   color: #61dafb;
+  transition: color 0.3s ease-in-out; 
+}
+
+.App-link:hover {
+  color: #a1acc2; 
 }
 
 @keyframes App-logo-spin {
@@ -34,5 +41,41 @@
   }
   to {
     transform: rotate(360deg);
+  }
+}
+
+#b1 {
+  color: white;
+  width: 100px;
+  height: 50px;
+  background-color: #282c34;
+  border-radius: 10px;
+  border-color: #a1acc2;
+  gap: 20px;
+  transition: all 0.3s ease-in-out; 
+}
+
+#b1:hover {
+  background-color: #a1acc2; 
+  color: #282c34; 
+  transform: scale(1.05); 
+  box-shadow: 0px 0px 15px rgba(255, 255, 255, 0.3);
+}
+
+#hd {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 60px;
+  font-style: italic;
+  animation: fadeIn 2s ease-in-out forwards;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
   }
 }

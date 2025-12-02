@@ -1,23 +1,23 @@
-import logo from './logo.svg';
+import { useEffect, useState } from 'react';
 import './App.css';
 
 function App() {
+  const [count, setCount] = useState(0)
+  const [color, setColor] = useState('gray')
+  // useEffect(() => {
+  //   document.title = 'Color: ${color}'
+  // }, [color]) 
+  useEffect(() => {
+    document.title = `Color: ${color}`
+  }, [color]) 
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+    <div className="App" style={{
+      background:color
+    }}>
+      <h2 id='hd'> Color: {color}</h2>
+      <button id='b1' onClick={() => setColor("red")}>Red</button>
+      <button id='b1' onClick={() => setColor("green")}>Green</button>
+      <button id='b1' onClick={() => setColor("blue")}>Blue</button>
     </div>
   );
 }
